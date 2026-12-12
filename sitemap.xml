@@ -1,1 +1,21 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://miguelizarazo.github.io/CV/index.html</loc></url><url><loc>https://miguelizarazo.github.io/CV/experiencia.html</loc></url><url><loc>https://miguelizarazo.github.io/CV/publicaciones.html</loc></url><url><loc>https://miguelizarazo.github.io/CV/docencia.html</loc></url><url><loc>https://miguelizarazo.github.io/CV/formacion.html</loc></url><url><loc>https://miguelizarazo.github.io/CV/habilidades.html</loc></url><url><loc>https://miguelizarazo.github.io/CV/divulgacion.html</loc></url><url><loc>https://miguelizarazo.github.io/CV/contacto.html</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://miguelizarazo.github.io/CV/contacto.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/divulgacion.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/docencia.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/experiencia.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/formacion.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/habilidades.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/index.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/publicaciones.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/temas/ciencia-de-datos-geociencias.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/temas/geofisica-aplicada.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/temas/geologia-y-geofisica.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/temas/geomecanica-y-fallas-geologicas.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/temas/insar-deformacion-superficial.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/temas/monitoreo-sismico.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/temas/prediccion-de-terremotos.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/temas/sismicidad-inducida-colombia.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/temas/sismologia.html</loc></url>
+  <url><loc>https://miguelizarazo.github.io/CV/temas/sismos-en-colombia.html</loc></url>
+</urlset>

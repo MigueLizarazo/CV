@@ -29,6 +29,16 @@ if(location.hostname==='miguelizarazo.github.io'){
  function close(){menu.setAttribute('aria-expanded','false')}
  document.addEventListener('click',e=>{if(!menu.contains(e.target))close()});
  document.addEventListener('focusin',e=>{if(!bar.contains(e.target))close()});
+ function reveal(){
+  let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}
+  const a=document.getElementById(id);if(!a)return;
+  for(let n=a;n;n=n.parentElement)if(n.matches('details'))n.open=true;
+  const article=a.closest('article');
+  if(article){const fold=article.querySelector('.fold');if(fold)fold.open=true}
+  requestAnimationFrame(()=>a.scrollIntoView({block:'start'}));
+ }
+ window.addEventListener('hashchange',reveal);
+ if(location.hash&&!phone.matches)reveal();
  let clear=()=>{};
  function layout(){
   clear(); if(!phone.matches)return;
@@ -144,12 +154,6 @@ if(location.hostname==='miguelizarazo.github.io'){
    fold(all('.intro p'),'Perfil profesional');
    fold(all('.areas .grid'),'Explorar las seis áreas')
   }
-  function reveal(){
-   const a=document.getElementById(location.hash.slice(1));if(!a)return;
-   const d=a.closest('details')||(a.matches('article')?$('.fold',a):null);if(d)d.open=true;
-   a.scrollIntoView({block:'start'})
-  }
-  on(window,'hashchange',reveal);
   on(document,'click',e=>{if(location.hash&&e.target.closest('a')?.hash===location.hash)reveal()});
   if(location.hash)reveal()
  }
