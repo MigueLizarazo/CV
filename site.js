@@ -13,7 +13,8 @@ if(location.hostname==='miguelizarazo.github.io'){
  gtag('js',new Date());gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false});
  document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;
  const event=a.hasAttribute('download')?'cv_download':a.protocol==='mailto:'?'email_click':a.hostname==='www.linkedin.com'?'linkedin_click':a.classList.contains('case')?'project_open':'';
- if(event)gtag('event',event,{section:location.pathname})})
+ if(event)gtag('event',event,{section:location.pathname})});
+ document.addEventListener('seismic-video-play',()=>{if(!window['ga-disable-'+id])gtag('event','video_start',{video_title:'sismicidad-3d-colombia',section:location.pathname})})
  }
  el('privacy').hidden=false;el('consent').hidden=!!choice;
  el('privacy').onclick=()=>{el('consent').hidden=false;el('yes').focus()};
@@ -158,4 +159,17 @@ if(location.hostname==='miguelizarazo.github.io'){
   if(location.hash)reveal()
  }
  phone.addEventListener('change',layout);layout()
+})();
+
+/* On-demand seismic video; native link fallback without dialog support. */
+(()=>{const dialog=document.getElementById('seismic-dialog');if(!dialog||typeof dialog.showModal!=='function')return;
+ const video=dialog.querySelector('video');let trigger=null,reported=false;
+ document.querySelectorAll('[data-video-open]').forEach(a=>a.addEventListener('click',e=>{
+  if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();trigger=a;reported=false;video.src=a.href;dialog.showModal();video.play().catch(()=>{});
+ }));
+ video.addEventListener('playing',()=>{if(!reported){reported=true;document.dispatchEvent(new Event('seismic-video-play'))}});
+ dialog.querySelector('[data-video-close]').addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});
+ dialog.addEventListener('close',()=>{video.pause();video.removeAttribute('src');video.load();trigger?.focus()});
 })();

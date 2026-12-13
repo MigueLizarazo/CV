@@ -134,3 +134,20 @@ html:has(#perfil):not(:has(details[open])){scroll-snap-type:y proximity}
 @media screen and (max-width:760px) and (prefers-reduced-motion:no-preference){
 .dock .extra:not([hidden]){animation:enter .2s ease}
 }
+
+/* Compact, optional seismic video demonstration */
+.seismic-demo{border:1px solid #c5d7db;border-radius:9px;padding:20px;margin:20px 0;scroll-margin-top:30px;background:#f5faf9}
+.seismic-demo h3{margin:0 0 14px;font-size:clamp(23px,2.2vw,29px)}
+.seismic-demo-grid{display:grid;grid-template-columns:minmax(120px,180px) minmax(0,1fr);gap:20px;align-items:center}
+.seismic-demo-grid p{font-size:15px;color:#425a69;margin:0 0 10px}
+.seismic-preview{display:block;position:relative;border:1px solid #c5d7db;border-radius:6px;overflow:hidden;background:white}
+.seismic-preview img{display:block;width:100%;height:auto}.seismic-preview span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#081e32e6;color:white;font-size:18px;padding-left:3px}
+.seismic-links{display:flex;flex-wrap:wrap;gap:8px 18px;border-top:1px solid #d6e2e5;margin-top:15px;padding-top:10px;font-size:14px}
+#seismic-dialog{width:min(820px,94vw);max-height:94vh;max-height:94dvh;border:1px solid #c5d7db;border-radius:9px;padding:14px;color:#122e43;background:white;overflow:auto}
+#seismic-dialog::backdrop{background:#081e32c9}.seismic-dialog-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}.seismic-dialog-head h3{font-size:20px;margin:0}.seismic-dialog-head button{flex-shrink:0;font-size:14px}#seismic-dialog video{display:block;width:100%;height:auto;max-height:75vh;max-height:75dvh;background:#fff;object-fit:contain}
+@media(max-width:760px){.seismic-demo{padding:14px;margin:16px 0}.seismic-demo-grid{grid-template-columns:1fr;gap:12px}.seismic-preview{max-width:220px}.seismic-links a{padding:6px 0}.seismic-dialog-head h3{font-size:17px}}
+
+/* Contextual professional navigation */
+.professional-next{margin-top:24px;margin-bottom:24px;padding-top:16px;border-top:1px solid #c5d7db;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center}
+.professional-next a{font-weight:600;display:inline-block;text-underline-offset:3px}
+@media(max-width:760px){.professional-next a{min-height:44px;display:flex;align-items:center}.professional-next{gap:4px 16px}}
